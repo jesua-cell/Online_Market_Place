@@ -34,10 +34,12 @@
 │   │   │   ├── apps.cpython-312.pyc
 │   │   │   ├── __init__.cpython-312.pyc
 │   │   │   ├── models.cpython-312.pyc
+│   │   │   ├── urls.cpython-312.pyc
 │   │   │   └── views.cpython-312.pyc
 │   │   ├── templates
 │   │   │   └── core
 │   │   ├── tests.py
+│   │   ├── urls.py
 │   │   └── views.py
 │   ├── db.sqlite3
 │   ├── items
@@ -54,14 +56,23 @@
 │   │   │   ├── admin.cpython-312.pyc
 │   │   │   ├── apps.cpython-312.pyc
 │   │   │   ├── __init__.cpython-312.pyc
-│   │   │   └── models.cpython-312.pyc
+│   │   │   ├── models.cpython-312.pyc
+│   │   │   ├── urls.cpython-312.pyc
+│   │   │   └── views.cpython-312.pyc
+│   │   ├── templates
+│   │   │   └── Item
 │   │   ├── tests.py
+│   │   ├── urls.py
 │   │   └── views.py
 │   ├── manage.py
 │   ├── media
 │   │   └── item_images
+│   │       ├── Kazam_screenshot_00014.png
 │   │       ├── Kazam_screenshot_00027.png
-│   │       └── Kazam_screenshot_00028.png
+│   │       ├── Kazam_screenshot_00027_sR451Fn.png
+│   │       ├── Kazam_screenshot_00028_mtzTd9J.png
+│   │       ├── Kazam_screenshot_00028.png
+│   │       └── Kazam_screenshot_00029.png
 │   └── puddle
 │       ├── asgi.py
 │       ├── __init__.py
@@ -75,4 +86,4 @@
 │       └── wsgi.py
 └── Structure.txt
 
-24 directories, 52 files
+26 directories, 61 files
