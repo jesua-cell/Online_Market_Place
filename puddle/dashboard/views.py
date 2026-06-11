@@ -10,3 +10,7 @@ def index(request):
     return render(request, 'dashboard/index.html', {
         'items': items,
     })
+
+def delete(request, pk):
+    item = get_object_or_404(Items, pk=pk, created_by=request.user)
+    item.delete()
