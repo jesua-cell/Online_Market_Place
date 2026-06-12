@@ -48,8 +48,16 @@
 │   │   ├── apps.py
 │   │   ├── __init__.py
 │   │   ├── migrations
-│   │   │   └── __init__.py
+│   │   │   ├── __init__.py
+│   │   │   └── __pycache__
 │   │   ├── models.py
+│   │   ├── __pycache__
+│   │   │   ├── admin.cpython-312.pyc
+│   │   │   ├── apps.cpython-312.pyc
+│   │   │   ├── __init__.cpython-312.pyc
+│   │   │   ├── models.cpython-312.pyc
+│   │   │   ├── urls.cpython-312.pyc
+│   │   │   └── views.cpython-312.pyc
 │   │   ├── templates
 │   │   │   └── dashboard
 │   │   ├── tests.py
@@ -83,10 +91,15 @@
 │   ├── manage.py
 │   ├── media
 │   │   └── item_images
+│   │       ├── 1d400e79e924b844848049f3e52172b2.jpg
 │   │       ├── 2483443e-e82b-4200-95c5-3d953eab10a8_0ytTQiM.png
 │   │       ├── 2483443e-e82b-4200-95c5-3d953eab10a8.png
 │   │       ├── 2483443e-e82b-4200-95c5-3d953eab10a8_R4bgtbs.png
+│   │       ├── -869922692.png
+│   │       ├── bryan-goff-f7YQo-eYHdM-unsplash.jpg
 │   │       ├── Caspar_David_Friedrich_-_Das_Eismeer_-_Hamburger_Kunsthalle_-_02.jpg
+│   │       ├── images323.jpeg
+│   │       ├── images.jpeg
 │   │       ├── Kazam_screenshot_00014.png
 │   │       ├── Kazam_screenshot_00027.png
 │   │       ├── Kazam_screenshot_00027_sR451Fn.png
@@ -106,4 +119,4 @@
 │       └── wsgi.py
 └── Structure.txt
 
-30 directories, 77 files
+32 directories, 88 files
