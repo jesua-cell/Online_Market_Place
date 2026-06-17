@@ -21,6 +21,15 @@
 │   ├── lib64 -> lib
 │   └── pyvenv.cfg
 ├── puddle
+│   ├── conversation
+│   │   ├── admin.py
+│   │   ├── apps.py
+│   │   ├── __init__.py
+│   │   ├── migrations
+│   │   │   └── __init__.py
+│   │   ├── models.py
+│   │   ├── tests.py
+│   │   └── views.py
 │   ├── core
 │   │   ├── admin.py
 │   │   ├── apps.py
@@ -119,4 +128,4 @@
 │       └── wsgi.py
 └── Structure.txt
 
-32 directories, 88 files
+34 directories, 95 files
